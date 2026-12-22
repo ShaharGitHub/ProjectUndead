@@ -12,7 +12,13 @@ public static class GlobalData
 {
     public static class Prompts
     {
-        public const string Interact = "Press <color=#BDFF47>'E'</color> to pick up\n";
+        public const string Interact = "Press <color=#BDFF47>'E'</color> to";
         public const string Price = "Price: ";
+    }
+
+    public static class Prices
+    {
+        public const int MysteryBox = 950;
+        public const int BaseDoors = 100;
     }
 }

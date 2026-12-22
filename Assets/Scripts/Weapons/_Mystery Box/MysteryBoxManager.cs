@@ -19,7 +19,6 @@ public class MysteryBoxManager : MonoBehaviour, IInteractable, IPriceable
 
     [Header("Settings:")]
     [SerializeField] private List<BaseWeaponData> _weaponPool;
-    [SerializeField] private int _price = 950;
     [SerializeField] private float _spinDuration = 4f;        // How long the weapons keep swapping
     [SerializeField] private float _swapInterval = 0.15f;     // Time between each swap
     [SerializeField] private float _grabTime = 8f;            // How long the player has to take the weapon
@@ -56,7 +55,7 @@ public class MysteryBoxManager : MonoBehaviour, IInteractable, IPriceable
     public string GetInteractPrompt()
     {
         if (_state != BoxStates.Idle) return "";
-        return $"{GlobalData.Prompts.Interact} <color=#08FFFA>Mystery Box</color>";
+        return $"{GlobalData.Prompts.Interact} open\n <color=#08FFFA>Mystery Box</color>";
     }
 
     public void Interact(PlayerInteract playerInteract)
@@ -84,7 +83,7 @@ public class MysteryBoxManager : MonoBehaviour, IInteractable, IPriceable
     public string GetPricePrompt()
     {
         if (_state != BoxStates.Idle) return "";
-        return $"{GlobalData.Prompts.Price} <color=#FFCD20>{_price}$</color>";
+        return $"{GlobalData.Prompts.Price} <color=#FFCD20>{GlobalData.Prices.MysteryBox}$</color>";
     }
 
     // ======================================== Box flow ======================================== //

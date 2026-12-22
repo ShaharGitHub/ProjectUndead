@@ -98,7 +98,7 @@ public class WeaponManager : MonoBehaviour, IWeapon, IInteractable, IPriceable
     {
         if (!_allowInteract) return "";
 
-        return $"{GlobalData.Prompts.Interact} <color=#08FFFA>{_currentWeaponData.Name}</color>";
+        return $"{GlobalData.Prompts.Interact} pick up\n <color=#08FFFA>{_currentWeaponData.Name}</color>";
     }
 
     public void Interact(PlayerInteract playerInteract)
